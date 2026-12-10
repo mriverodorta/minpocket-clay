@@ -31,4 +31,4 @@ git cherry-pick <the MinPocket commits of the current minpocket branch>
 ```
 
 Then check MinPocket UI with the new `clay.h` (its `meson test`, goldens included), move `minpocket` to the new branch,
-and vendor the file into `minpocketui/vendor/clay/` with the commit id in its README.
+and vendor the file into MinPocket UI's `vendor/clay/` (local checkout `../minpocket-ui`) with the commit id in its README.
