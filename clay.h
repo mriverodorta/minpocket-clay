@@ -1,4 +1,6 @@
 // VERSION: 0.14
+// MODIFIED for MinPocket (https://github.com/mriverodorta/minpocket-clay, branch minpocket); this is not the
+// original upstream file. MINPOCKET.md lists every change.
 
 /*
     NOTE: In order to use this library you must define
