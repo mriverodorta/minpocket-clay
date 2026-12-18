@@ -20,6 +20,7 @@ marked as modified.
 | `Clay_ClipElementConfig.drawOnly`: a clip that only clips drawing, so its children still compress along the clipped axis | `mp_ui_style.clip` means "clip children to this box"; scroll containers keep the upstream behaviour |
 | `clay.h` marked as modified | zlib licence, clause 2 |
 | `CLAY_DISABLE_DEBUG_VIEW`: defined together with `CLAY_IMPLEMENTATION`, it leaves the debug view out of the build, and `Clay_SetDebugModeEnabled()` keeps debug mode off | MinPocket UI never enables the debug view, but `Clay_EndLayout()` reaches it through a run-time flag, so no linker can drop it: about 20 KB of code in every program and in the shared library |
+| The element map keeps only the ids the last layout declared: `Clay_BeginLayout()` drops the others and links the buckets again | Upstream keeps every id it has ever seen and, once the map is full, leaves new elements out of it without an error, so `Clay_GetElementData()` no longer finds them: a list walked through thousands of rows, or a screen whose pages get new ids, filled it (MinPocket UI 2.12.0) |
 
 ## Updating from upstream
 
